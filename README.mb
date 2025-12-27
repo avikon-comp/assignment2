@@ -1,0 +1,36 @@
+# Vehicle Management System
+
+## A. Project Overview
+This project demonstrates core Object-Oriented Programming principles: inheritance, composition, aggregation, and abstraction. It models a simple vehicle system with different vehicle types and drivers.
+
+## B. Class Hierarchy
+- **Vehicle** (abstract superclass)
+  - Fields: brand, year (protected)
+  - Abstract methods: startEngine(), stopEngine()
+  - Concrete method: displayInfo()
+
+- **Car, Motorcycle, Truck** (subclasses)
+  - Each extends Vehicle
+  - Override startEngine() and stopEngine()
+  - Additional fields specific to each type
+  - Use `super()` in constructors
+
+- **Driver**
+  - Demonstrates composition (Vehicle owns a Driver)
+  - One Driver can be associated with multiple Vehicles (aggregation)
+
+## C. Instructions to Compile and Run
+1. Navigate to `src/`
+2. Compile: `javac *.java`
+3. Run: `java Main`
+
+## D. Screenshots
+(Place screenshot of terminal output here)
+
+## E. Reflection
+Inheritance allowed us to reuse common logic in the Vehicle class, while method overriding let each vehicle type customize engine behavior. Using protected access simplified subclass field access. The main challenge was managing type casting when accessing Driver info from a Vehicle array.
+
+## GitHub Repository Structure
+- `src/` – all Java source files
+- `docs/` – screenshot
+- `README.md` – this file
